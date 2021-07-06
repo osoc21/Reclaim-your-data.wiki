@@ -7,5 +7,6 @@
 
 ### Read & Write Data
 - [https://docs.inrupt.com/developer-tools/javascript/client-libraries/tutorial/read-write-data/](https://docs.inrupt.com/developer-tools/javascript/client-libraries/tutorial/read-write-data/)
+- [PROV4ITDaTa](https://prov4itdata.ilabt.imec.be/docs/) to retrieve images & extract metadata
 
 
