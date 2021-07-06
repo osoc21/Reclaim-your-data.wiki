@@ -10,5 +10,5 @@
 - [PROV4ITDaTa](https://prov4itdata.ilabt.imec.be/docs/) to retrieve images & extract metadata
 
 ### Image convention
-- [PDS Interop](https://pdsinterop.org/conventions/images/)
+- [PDS(Personal Data Stores) Interop](https://pdsinterop.org/conventions/images/)
 
