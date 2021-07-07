@@ -9,6 +9,8 @@
 - [https://docs.inrupt.com/developer-tools/javascript/client-libraries/tutorial/read-write-data/](https://docs.inrupt.com/developer-tools/javascript/client-libraries/tutorial/read-write-data/)
 - [PROV4ITDaTa](https://prov4itdata.ilabt.imec.be/docs/) to retrieve images & extract metadata
 
+### ACL (Access Control Lists) Management
+- Manage access control lists using the inrupt solid client [here](https://docs.inrupt.com/developer-tools/javascript/client-libraries/tutorial/manage-access-control-list/)
 ### Image convention
 - [PDS(Personal Data Stores) Interop](https://pdsinterop.org/conventions/images/)
 
