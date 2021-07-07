@@ -12,3 +12,7 @@
 ### Image convention
 - [PDS(Personal Data Stores) Interop](https://pdsinterop.org/conventions/images/)
 
+Other use cases for an insight
+- [ Add a friend on Solid](https://taisukef.github.io/solid-addfriend/)
+
+
