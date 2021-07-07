@@ -1,5 +1,5 @@
 # Useful links
-
+## Solid Related Stuff
 ### Initial Inrupt tutorial
 - [https://docs.inrupt.com/developer-tools/javascript/client-libraries/tutorial/getting-started/](https://docs.inrupt.com/developer-tools/javascript/client-libraries/tutorial/getting-started/)
 > Solid(Social Linked Data) React SDK
@@ -22,5 +22,11 @@ Other use cases for an insight
 
 ### Community
 - Solid on [Gitter](https://gitter.im/solid/chat)
+
+## Git
+### How to remove a file from a commit
+- [https://devconnected.com/how-to-remove-files-from-git-commit/]
+> use ```git reset HEAD <file>``` to remove a specific file from your commit
+
 
 
