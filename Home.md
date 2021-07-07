@@ -15,4 +15,7 @@
 Other use cases for an insight
 - [ Add a friend on Solid](https://taisukef.github.io/solid-addfriend/)
 
+### Community
+- Solid on [Gitter](https://gitter.im/solid/chat)
+
 
