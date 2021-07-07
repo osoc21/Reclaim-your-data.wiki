@@ -22,6 +22,9 @@
   - Google photo
   - Others?
 
+- Tag image
+  - Assign freeform labels to organize?
+
 - Share image with
   - Identify friend (webid???)
   - Give right (read/write/revoke)
@@ -30,3 +33,9 @@
 
 - Contact List
   - Map webid to human names to make sharing easier?
+
+## On the backend
+
+- Anything we save need to be in the solid pod one way or the other
+- Ex: tags (if we go that way) need to go in metadata
+- Sharing should work with solid ACL capability
