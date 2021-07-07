@@ -27,6 +27,8 @@ Other use cases for an insight
 ### How to remove a file from a commit
 - [https://devconnected.com/how-to-remove-files-from-git-commit/]
 > use ```git reset HEAD <file>``` to remove a specific file from your commit
+### Untrack files that are already commited but now in gitignore
+- [https://sufiyanyasa.com/blog/git-untrack-file/](https://sufiyanyasa.com/blog/git-untrack-file/)
 
 
 
