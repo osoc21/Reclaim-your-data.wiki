@@ -11,6 +11,9 @@
 
 ### ACL (Access Control Lists) Management
 - Manage access control lists using the inrupt solid client [here](https://docs.inrupt.com/developer-tools/javascript/client-libraries/tutorial/manage-access-control-list/)
+> using-acl-files-to-define-access-rights
+- [https://forum.solidproject.org/t/using-acl-files-to-define-access-rights/3121](using-acl-files-to-define-access-rights)
+
 ### Image convention
 - [PDS(Personal Data Stores) Interop](https://pdsinterop.org/conventions/images/)
 
