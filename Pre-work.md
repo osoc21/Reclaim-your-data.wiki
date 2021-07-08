@@ -16,7 +16,19 @@
   - Ideally have a basic but workable v1 plans, with possible extensions
 - Plan (ie: how are we going to get the v1)
 
+## What
+
+### Wireframe
+
+Let's review the wireframes together and set on a goal / list of features/actions/screens
+
+### Phasing
+
+Ideally we want to remove a maximum of things out of that list to create a first "v1" list and then a list of improvements
+
 ## Architecture
+
+From our
 
 First [attempt](https://excalidraw.com/#json=5482955287822336,4P9HqttwXQ3dW6WcQw5QzQ)
 
