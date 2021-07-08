@@ -50,14 +50,14 @@ If we don't do the RML (yet?) - we don't need a back end at all!
 
 image1.json
 
-`- name`
-`- location`
-`- timestamp`
-`- sharedwith`
-  `- webid1`: editor
-  `- webid2`: viewer
-`- tags`
-  `- blue`
-  `- green`
+- name
+- location```
+```- timestamp```
+```- sharedwith```
+  ```- webid1`: editor``
+  ```- webid2`: viewer``
+```- tags```
+  ```- blue```
+  ```- green```
 
 sharewithme.json - same as above without the sharedwith but with "sharedby". Ie when someone share something with you we put it there (how can we do that exactly)
