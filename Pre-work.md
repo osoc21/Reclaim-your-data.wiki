@@ -18,7 +18,7 @@
 
 ## Architecture
 
-First [!attempt](https://excalidraw.com/#json=5482955287822336,4P9HqttwXQ3dW6WcQw5QzQ)
+First [attempt](https://excalidraw.com/#json=5482955287822336,4P9HqttwXQ3dW6WcQw5QzQ)
 
 If we don't do the RML (yet?) - we don't need a back end at all!
 
@@ -48,4 +48,4 @@ image1.json
   `- blue`
   `- green`
 
-sharewithme.json - same as above without the sharedwith but with "sharedby"
+sharewithme.json - same as above without the sharedwith but with "sharedby". Ie when someone share something with you we put it there (how can we do that exactly)
