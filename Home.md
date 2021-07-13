@@ -30,5 +30,8 @@ Other use cases for an insight
 ### Untrack files that are already commited but now in gitignore
 - [https://sufiyanyasa.com/blog/git-untrack-file/](https://sufiyanyasa.com/blog/git-untrack-file/)
 
+## Deploying GH - Pages
+- [https://create-react-app.dev/docs/deployment/#github-pages](https://create-react-app.dev/docs/deployment/#github-pages)
+
 
 
