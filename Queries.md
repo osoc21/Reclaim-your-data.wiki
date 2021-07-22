@@ -2,9 +2,9 @@ Queries
 
 https://pod.inrupt.com/wepodrom/contacts/Person/eafe09c7-4741-4251-91e3-90b0ea2aa043/index.ttl#this
 
-SELECT * WHERE {
+`SELECT * WHERE {
     ?s <http://www.w3.org/2006/vcard/ns#fn> ?o
-}
+}`
 
 Returns 
 
