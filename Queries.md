@@ -18,6 +18,9 @@ Returns
 Source : https://pod.inrupt.com/wepodrom/contacts/Person/eafe09c7-4741-4251-91e3-90b0ea2aa043/index.ttl#this
 >Query
 
+## SpaqlUpdate
+https://comunica.dev/docs/query/getting_started/update_app/ 
+
 `SELECT ?o WHERE {
     ?s <http://www.w3.org/2006/vcard/ns#value> ?o
 }`
